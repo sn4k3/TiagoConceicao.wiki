@@ -376,4 +376,4 @@ Then apply the Blueo glass if you dislike the metal ring
 ## Power banks
 
 - [INIU Cougar P63-E1 Power Bank Smallest 100W 25000mAh](https://eu-main.iniushop.com/products/iniu-cougar-p63-e1-power-bank-smallest-100w-25-000mah)
-- 
+- [INIU Cougar P62-E1 Power Bank Smallest 65W 20000mAh](https://eu-main.iniushop.com/products/iniu-cougar-p62-e1-power-bank-smallest-65w-20-000mah)
