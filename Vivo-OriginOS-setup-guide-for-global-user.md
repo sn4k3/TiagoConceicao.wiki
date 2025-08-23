@@ -12,6 +12,9 @@
 # Not working features
 
 - Google timeline
+- "Ok Google" voice activation
+- Hold power button to trigger your AI
+- Double click power to trigger your wallet app
 - WearOS (Some users report that installing WearOS via vivo store works with Samsung watches)
 - eSim ([Workaround](https://github.com/sn4k3/TiagoConceicao/wiki/Vivo-OriginOS-setup-guide-for-global-user#esim))
 - Cell bands ([Check for coverage](https://www.kimovil.com/en/frequency-checker/XX/vivo-x200-ultra))
@@ -223,6 +226,75 @@ Search for: eSim adapter sim card
 - [Aliexpress](https://aliexpress.com/w/wholesale-esim-adapter-sim-card.html?g=y&SearchText=esim+adapter+sim+card&sortType=total_tranpro_desc)
 - [Aliexpress - Open Source eSIM Physical Card EasyEUICC](https://aliexpress.com/item/1005008247200608.html)
 - [Aliexpress - 9eSIM V3](https://aliexpress.com/item/1005008192131209.html)
+
+## Circle to search / AI Assistant
+
+If you want to circle to search and AI trigger with gestures, [read here](https://www.reddit.com/r/Vivo/comments/1kn3xdx/guide_google_assistant_on_cn_rom)
+Otherwise, continue in this guide:
+
+1. Install:
+  - [Google](https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox)
+  - [Google Gemini](https://play.google.com/store/apps/details?id=com.google.android.apps.bard)
+  - Obtainium
+2. Open Obtainium
+  - Click "Add app"
+  - On URL input: https://github.com/parallelcc/MiCTS
+  - Click Add
+  - Install
+3. Open Google app
+  - Go to settings
+  - Go to Google Assistant
+  - Choose your digital assistant
+  - Select Gemini if installed or Google
+4. Done
+
+If you click and hold home button, it will trigger Google Assistant.
+For Circle to Search you need to open the MiCTS app, you can use button mapper and hold camera button to trigger it, but it fails most of the times.
+I have it to trigger manually by open the app but also have added to Quick Toggles and Right-side bar to have an easy access, it does not brother me and the mapper app not required at all.
+
+![Screenshot_20250823_183119](https://github.com/user-attachments/assets/4f52b9e9-0ee2-460f-93a7-4c16ff9ded73)
+![Screenshot_20250823_183735](https://github.com/user-attachments/assets/9ebca9c0-1961-4b77-a78b-9363a0455a2a)
+
+**NOTE:** You may experience Google Assistant no longer work after some OriginOS update, you need to repeat the "Choose your digital assistant" step, change to random option and back to your preferred option to fix it.
+
+# Prompt Notifications
+
+I have no problem with notifications, but many people report delay with notification. 
+Here what you should do if you experience delay or lack of notification:
+
+1. Go to app settings
+2. Disable "Pause activity", it remove permissions, notifications and files when not using app for a long time
+3. Go to "Notifications" and check if are enabled
+4. Go back and go Permissions -> All permissions
+5. Enable "Autorun"
+6. Enable "Floating window" if app supports and you want that feature
+7. Enable "Show in lock screen" if you want that 
+8. DO NOT set battery to unrestricted / high usage yet!
+9. Test the app and see if its enough to fix the delayed notifications.
+10. If still have problem, return to same permissions menu and enable "Associated startup", this allow other apps and some android triggers to call the app and may solve the problem. (When you enable this a popup shows with the list of relatives that can trigger the app, if nothing show there then this step will most liekly have no effect)
+11. Test the app and see if its enough to fix the delayed notifications.
+12. If still have problem, go app settings -> Battery duration -> Power consumption management -> Allow high usage
+  - This option most of the time is not required. I use only the "Autorun" permission and I get notifications on time, even without Autorun enabled on Facebook Messager and Facebook, I still get notifications in time. 
+  - Do not give all permissions if not required!
+13. Apply same permissions to apps you require prompt/fix notifications
+
+# Background usage
+
+For apps that must run in background 24/7, such as glicose monitor, gps maps, trackers, etc, apply these settings:
+
+- Autorun: Yes
+- Associated Startup: Yes (If present on list and if the popup show any relative)
+- Battery -> Allow High Usage
+
+![Screenshot_20250823_190532](https://github.com/user-attachments/assets/c4f6903a-fdee-4674-99cc-373f077ea586)
+![Screenshot_20250823_190417](https://github.com/user-attachments/assets/5407d9bd-084d-40b2-89bd-7b51f2d875b7)
+
+The apps still closes if you go to recent apps and clear the buffer, to prevent that, select the apps you want and lock them, that way will never close them unless you do.
+The locked apps will show with a locker icon.
+
+![Screenshot_20250823_185628](https://github.com/user-attachments/assets/dd4616f6-ad11-4a1a-a36e-8906332949be)
+
+Note: By setting High usage doesn't mean app will run all the time, for example, OsmAnd and Google Maps, when you close them they will no longer run in background. The BatteryGuru will trigger periodical updates and use very little mAh. Don't fear to use this option where required BUT absolutely not use when not.
 
 # FAQS
 
