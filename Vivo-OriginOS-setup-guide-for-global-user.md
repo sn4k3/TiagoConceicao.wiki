@@ -151,10 +151,10 @@ Sometimes the threshold is not respected, maybe phone detects that it's time to 
 
 I recommend to clean and have only the essential.
 
-Left content:
+## Left content
 ![Screenshot_20250823_172929](https://github.com/user-attachments/assets/c3f6b6f3-f2c3-4eae-9135-17da3e85a6ce)
 
-Global search:
+## Global search
 ![Screenshot_20250823_175726](https://github.com/user-attachments/assets/e051bd4f-f783-4243-97c5-def800c032ab)
 
 
