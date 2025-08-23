@@ -27,7 +27,7 @@
 
 1. Unbox your phone.
 2. If your phone has been setup by seller to install Google Store -> Factory reset / format the phone. (This is to get the first setup experience and configure as desired AND NOT because fear malware/seller manipulation [they are professional and clean]).
-3. Configure the first setup dialog and you wish, read each description and decide for yourself. I recommend to disable most of stuff.
+3. Configure the first setup dialog at your wish, read each description and decide for yourself. I recommend to disable most of stuff.
 4. Open Blue Copilot, go to settings, find the option to disable hold power button to trigger and disable it. (This step must be done with the app installed)
 5. On home screen do the zoom-out gesture to present the arrangement.
 6. Select all apps you want to uninstall (It can batch uninstall), that will be most of them. I have kept:
