@@ -12,6 +12,7 @@
 # Not working features 🚫
 
 - Google timeline
+- Google Earthquake Alerts
 - "Ok Google" voice activation
 - Hold power button to trigger your AI
 - Double click power to trigger your wallet app
