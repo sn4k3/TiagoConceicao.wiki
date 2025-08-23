@@ -72,15 +72,17 @@
 - [Google Keep](https://play.google.com/store/apps/details?id=com.google.android.keep) - Better notes with sync.
 - [Google Gemini](https://play.google.com/store/apps/details?id=com.google.android.apps.bard) - AI assistant.
 - [Google Authenticator](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2)
+- [Google Health connect](https://play.google.com/store/apps/details?id=com.google.android.apps.healthdata) - If you use fitness apps and trackers install this app to manage, connect and share health data with apps.
+- [DeepL](https://play.google.com/store/apps/details?id=com.deepl.mobiletranslator) - Alternative to Google Translator, better translations.
 - [Solid Explorer File Manager](https://play.google.com/store/apps/details?id=pl.solidexplorer2) - best explorer, I have the pro for long time, it allow to  connect to cloud services, network shares and create a FTP server to access your device files via a FTP client, very handy and a must have.
 - [FolderSync](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite) - Allows to sync files in one-tap, very useful to send all your photos to your PC, you can configure rules, pair syncs, filters, events, etc. For example, in one-tap all photos on DCIM, Screenshots are sent to my PC and get removed from phone, sync to right direction only. Spare a ton of time and remove the need for USB connection.
-- [Health connect](https://play.google.com/store/apps/details?id=com.google.android.apps.healthdata) - If you use fitness apps and trackers install this app to manage, connect and share health data with apps.
 - [Calculator++](https://play.google.com/store/apps/details?id=org.solovyev.android.calculator) - A better calculator
 - [Battery Guru](https://play.google.com/store/apps/details?id=com.paget96.batteryguru) - If you want to monitor your battery and app drain, android bulti-in manager is still primitive and not close to what a 3rd party app can offer.
 - [Bitwarden](https://play.google.com/store/apps/details?id=com.x8bit.bitwarden) - Best password manager with sync and auto-fill.
 - [OsmAnd](https://play.google.com/store/apps/details?id=net.osmand) - Best offline map and GPS you can have, but complex need a learning curve.
 - [GrayJay](https://grayjay.app) - Alternative to Youtube, opensource, privacy focus, premium features like download and offline view, works with multiple sources (YoutTube, Spotify, SoundCloud, etc.)
 - [Canta](https://play.google.com/store/apps/details?id=io.github.samolego.canta) - Debloats and uninstall apps, requires Shizuku and allow Canta on it.
+- [Activity Launcher](https://play.google.com/store/apps/details?id=de.szalkowski.activitylauncher) - Allow to search and launch hidden activities, like notification history.
 
 ## Premium Apps 💰
 
