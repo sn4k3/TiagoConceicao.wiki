@@ -1,6 +1,6 @@
 **This guide provides hints and information to setup and polish your first OriginOS device based on global users and X200 Ultra.**
 
-# Here to buy
+# Here to buy 🛒
 
 | Store | EU tax-free | Worldwide tax-free | Warranty |
 | ------------- | :-------------: | :-------------: | :-------------: |
@@ -9,7 +9,7 @@
 | [Trinity Electronic](https://trinityelectronic.boutir.com) | ❌ | ❌ | 1 year (China) |
 | Aliexpress | ❌ | ❌ | ❌ |
 
-# Not working features
+# Not working features 🚫
 
 - Google timeline
 - "Ok Google" voice activation
@@ -22,7 +22,7 @@
   - Scroll down to country and select your country
   - You will get a list of providers with supported bands
 
-# First setup
+# First setup 
 
 1. Unbox your phone.
 2. If your phone has been setup by seller to install Google Store -> Factory reset / format the phone. (This is to get the first setup experience and configure as desired AND NOT because fear malware/seller manipulation [they are professional and clean]).
@@ -47,7 +47,7 @@
 13. Go to V-Appstore, search for: "Google play" and install it.
 14. Configure your google account, check for updates and start to install your apps.
 
-# Default apps and recommendations
+# Default apps and recommendations ⭐
 
 ## My recommendation for default apps (Your may vary)
 
@@ -80,7 +80,7 @@
 - [OsmAnd](https://play.google.com/store/apps/details?id=net.osmand) - Best offline map and GPS you can have, but complex need a learning curve.
 - [GrayJay](https://grayjay.app) - Alternative to Youtube, opensource, privacy focus, premium features like download and offline view, works with multiple sources (YoutTube, Spotify, SoundCloud, etc.)
 
-## Premium Apps
+## Premium Apps 💰
 
 - [Motion Camera Pro](https://play.google.com/store/apps/details?id=com.motioncam.pro) - If you want to unlock full RAW video capabilities and/or LOG with LUT, this unlock your camera to maximum potential but require post-process and lots of space. This also have some draw backs as it bypass all hardware "goodies". [Sample vlog](https://www.youtube.com/watch?v=pZVnaPboTIQ).
 - [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm) - Automate and schedule actions and workflows on your device.
@@ -102,9 +102,9 @@
   - Install
 
 
-# Recommended settings:
+# Recommended settings 🛠️
 
-## Battery
+## Battery 🔋
 
 - Go to Settings
 - Battery
@@ -131,7 +131,7 @@ This will keep your battery to your set level instead of 100%, will prolong the 
 Sometimes the threshold is not respected, maybe phone detects that it's time to do a full charge or some bug, still don't worry about that, most of the times it will stop at your threshold.
 
 
-## Screen
+## Screen 
 
 - Go to Settings
 - Screen and light
@@ -143,7 +143,7 @@ Sometimes the threshold is not respected, maybe phone detects that it's time to 
   - NOTE: Ideal framerate comes from the app, if you select 120Hz and app don't have enough frames to display it will render less frames and not make use of the 120Hz. The 120Hz is also not noticable most of time and for most people, the benefits are low and you will consume more battery. As 60Hz is more than enought and behaves better than adaptative, I recommend to use it.
   - Adaptative wins if you do lots of scrolling.
 
-## Passwords autofill
+## Passwords autofill 🔑
 
 - Go to Settings
 - Search for: "Autofill" or "password"
@@ -151,7 +151,7 @@ Sometimes the threshold is not respected, maybe phone detects that it's time to 
 - Change the default to Google
 
 
-# Homepage
+# Homepage 🏠
 
 I recommend to clean and have only the essential.
 
@@ -162,7 +162,7 @@ I recommend to clean and have only the essential.
 ![Screenshot_20250823_175726](https://github.com/user-attachments/assets/e051bd4f-f783-4243-97c5-def800c032ab)
 
 
-# Debloat system apps
+# Debloat system apps 🚮
 
 Most of system apps can't be uninstalled, for the exceptions I made a compact list.
 You need Shizuku and Canta for this step.
@@ -215,7 +215,7 @@ You need Shizuku and Canta for this step.
 }
 ```
 
-# Workarounds
+# Workarounds 🔧
 
 ## eSim
 
@@ -257,7 +257,7 @@ I have it to trigger manually by open the app but also have added to Quick Toggl
 
 **NOTE:** You may experience Google Assistant no longer work after some OriginOS update, you need to repeat the "Choose your digital assistant" step, change to random option and back to your preferred option to fix it.
 
-# Prompt Notifications
+# Prompt Notifications 💬
 
 I have no problem with notifications, but many people report delay with notification. 
 Here what you should do if you experience delay or lack of notification:
@@ -278,7 +278,7 @@ Here what you should do if you experience delay or lack of notification:
   - Do not give all permissions if not required!
 13. Apply same permissions to apps you require prompt/fix notifications
 
-# Background usage
+# Background usage ⚙️
 
 For apps that must run in background 24/7, such as glicose monitor, gps maps, trackers, etc, apply these settings:
 
@@ -308,9 +308,9 @@ Note: By setting High usage doesn't mean app will run all the time, for example,
   - I use a 9V 18W charger from my old Mi8, it already charges very fast and I fell no need to be faster, however you are safe up to 30W (I recommend 24W most) to keep your battery healthy overtime.
   - Brands don't care about battery life because they dictated that you must use your phone for 1 to 2 years before replacing with new gen. And battery will last that time (Most of the times), but they care about stats and being on top of convenience, which is, charge your phone in a second at the cost of battery.
 
-# FAQS
+# FAQS ❓
 
-## Banking and payment apps
+## Banking and payment apps 🏦
 
 There are ton of questions about this topic, will it work?
 Short anwser: YES! Google wallet, banking apps are working without problem!
