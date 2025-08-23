@@ -71,6 +71,7 @@
 - [Solid Explorer File Manager](https://play.google.com/store/apps/details?id=pl.solidexplorer2) - best explorer, I have the pro for long time, it allow to  connect to cloud services, network shares and create a FTP server to access your device files via a FTP client, very handy and a must have.
 - [FolderSync](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite) - Allows to sync files in one-tap, very useful to send all your photos to your PC, you can configure rules, pair syncs, filters, events, etc. For example, in one-tap all photos on DCIM, Screenshots are sent to my PC and get removed from phone, sync to right direction only. Spare a ton of time and remove the need for USB connection.
 - [Health connect](https://play.google.com/store/apps/details?id=com.google.android.apps.healthdata) - If you use fitness apps and trackers install this app to manage, connect and share health data with apps.
+- [Calculator++](https://play.google.com/store/apps/details?id=org.solovyev.android.calculator) - A better calculator
 - [Battery Guru](https://play.google.com/store/apps/details?id=com.paget96.batteryguru) - If you want to monitor your battery and app drain, android bulti-in manager is still primitive and not close to what a 3rd party app can offer.
 - [Bitwarden](https://play.google.com/store/apps/details?id=com.x8bit.bitwarden) - Best password manager with sync and auto-fill.
 - [OsmAnd](https://play.google.com/store/apps/details?id=net.osmand) - Best offline map and GPS you can have, but complex need a learning curve.
@@ -78,6 +79,7 @@
 ## Premium Apps
 
 - [Motion Camera Pro](https://play.google.com/store/apps/details?id=com.motioncam.pro) - If you want to unlock full RAW video capabilities and/or LOG with LUT, this unlock your camera to maximum potential but require post-process and lots of space. This also have some draw backs as it bypass all hardware "goodies". [Sample vlog](https://www.youtube.com/watch?v=pZVnaPboTIQ).
+- [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm) - Automate and schedule actions and workflows on your device.
 
 ## Outside Google-play
 
