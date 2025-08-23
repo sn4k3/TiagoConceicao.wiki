@@ -182,7 +182,7 @@ You need Shizuku and Canta for this step.
 ```json
 {
   "name": "VivoX200Ultra",
-  "description": "",
+  "description": "Cleans system bloatware",
   "createdDate": 1755968304209,
   "version": "1.0",
   "apps": [
