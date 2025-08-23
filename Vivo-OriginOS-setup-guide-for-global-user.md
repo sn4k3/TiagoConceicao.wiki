@@ -41,7 +41,7 @@
 
 7. Some apps does not have an icon, go to Settings -> Apps -> Manager.
 8. Find all other hidden apps from vivo or related and uninstall if you feel safe to.
-9. You can do the same with system apps (Show system), search for "vivo" keyword and get rid of a few if able to uninstall, but don't worry much about this step and only do if you know what you are doing.
+9. You can do the same with system apps (Show system), search for "vivo" and "baidu" keywords and get rid of a few if able to uninstall, but don't worry much about this step and only do if you know what you are doing.
 10. At this point phone is clean from bloatware!
 11. Go to settings, explore each menu and entry, take your time to read each description and configure all options according your preference. It's important to go sequential and not jump, do this with spare time!
 12. Go to settings, search for: "Google", find the Basic google services and enable.
