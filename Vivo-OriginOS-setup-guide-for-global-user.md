@@ -80,6 +80,7 @@
 - [Bitwarden](https://play.google.com/store/apps/details?id=com.x8bit.bitwarden) - Best password manager with sync and auto-fill.
 - [OsmAnd](https://play.google.com/store/apps/details?id=net.osmand) - Best offline map and GPS you can have, but complex need a learning curve.
 - [GrayJay](https://grayjay.app) - Alternative to Youtube, opensource, privacy focus, premium features like download and offline view, works with multiple sources (YoutTube, Spotify, SoundCloud, etc.)
+- [Canta](https://play.google.com/store/apps/details?id=io.github.samolego.canta) - Debloats and uninstall apps, requires Shizuku and allow Canta on it.
 
 ## Premium Apps 💰
 
@@ -92,8 +93,6 @@
 - [Obtainium](https://github.com/ImranR98/Obtainium) - Download from Droid-ify, updates apps directly from github or other source, for apps that are not listed on any of your stores.
 - [Shizuku](https://shizuku.rikka.app) - Download from Droid-ify, Allow apps to use adb/root privileges and system APIs.
   - Requires adb wifi, follow steps to activate
-- [Canta](https://github.com/samolego/Canta) - Download from Droid-ify, Debloats and uninstall apps.
-  - Requires Shizuku and allow Canta on it
 - [WiFiList](https://github.com/jaredcat/WiFiList) - Show stored wifi passwords
   - Requires Obtainium
   - Open Obtainium
