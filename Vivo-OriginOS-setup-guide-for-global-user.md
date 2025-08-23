@@ -296,7 +296,7 @@ The locked apps will show with a locker icon.
 
 Note: By setting High usage doesn't mean app will run all the time, for example, OsmAnd and Google Maps, when you close them they will no longer run in background. The BatteryGuru will trigger periodical updates and use very little mAh. Don't fear to use this option where required BUT absolutely not use when not.
 
-# Charging habits for better battery life
+# Charging habits for better battery life 🔋
 
 - It's ok to charge whatever you want, if you have 60% but need more capacity for the next day to be safe, don't be afraid to charge it.
 - Don't go below 20%
