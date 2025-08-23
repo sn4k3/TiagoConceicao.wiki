@@ -159,6 +159,59 @@ I recommend to clean and have only the essential.
 ![Screenshot_20250823_175726](https://github.com/user-attachments/assets/e051bd4f-f783-4243-97c5-def800c032ab)
 
 
+# Debloat system apps
+
+Most of system apps can't be uninstalled, for the exceptions I made a compact list.
+You need Shizuku and Canta for this step.
+
+1. Copy all the json text below
+2. Open Canta, make sure is allowed under Shizuku permissions
+3. Tap on 3 dots
+4. Click "Presets"
+5. Click "+" then on arrow down icon
+6. Click "Import from clipboard"
+7. Click "Apply Preset"
+8. Apps on the list are now uninstalled (You can install back if you wish)
+9. If you want, explore other apps to potential uninstall, look for "Recommended" label, few with System label alone are also safe. Make sure you know what you are uninstalling. Keep in mind most won't uninstall (They are protected).
+
+```json
+{
+  "name": "VivoX200Ultra",
+  "description": "",
+  "createdDate": 1755968304209,
+  "version": "1.0",
+  "apps": [
+    {
+      "packageName": "com.vivo.visionaid.builtin"
+    },
+    {
+      "packageName": "org.ifaa.aidl.manager"
+    },
+    {
+      "packageName": "com.tencent.soter.soterserver"
+    },
+    {
+      "packageName": "com.vivo.smartanswer"
+    },
+    {
+      "packageName": "com.baidu.input_vivo"
+    },
+    {
+      "packageName": "com.vivo.browser"
+    },
+    {
+      "packageName": "com.baidu.map.location"
+    },
+    {
+      "packageName": "com.vivo.secime.service"
+    },
+    {
+      "packageName": "com.vivo.nps"
+    }
+  ]
+}
+```
+
 # Workarounds
 
 ## eSim
