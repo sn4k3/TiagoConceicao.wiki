@@ -273,7 +273,7 @@ Here what you should do if you experience delay or lack of notification:
 7. Enable "Show in lock screen" if you want that 
 8. DO NOT set battery to unrestricted / high usage yet!
 9. Test the app and see if its enough to fix the delayed notifications.
-10. If still have problem, return to same permissions menu and enable "Associated startup", this allow other apps and some android triggers to call the app and may solve the problem. (When you enable this a popup shows with the list of relatives that can trigger the app, if nothing show there then this step will most liekly have no effect)
+10. If still have problem, return to same permissions menu and enable "Associated startup", this allow other apps and some android triggers to call the app and may solve the problem. (When you enable this a popup shows with the list of relatives that can trigger the app, if nothing show there then this step will most likely have no effect)
 11. Test the app and see if its enough to fix the delayed notifications.
 12. If still have problem, go app settings -> Battery duration -> Power consumption management -> Allow high usage
   - This option most of the time is not required. I use only the "Autorun" permission and I get notifications on time, even without Autorun enabled on Facebook Messager and Facebook, I still get notifications in time. 
