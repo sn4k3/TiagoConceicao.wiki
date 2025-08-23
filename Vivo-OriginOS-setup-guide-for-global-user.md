@@ -314,8 +314,8 @@ Note: By setting High usage doesn't mean app will run all the time, for example,
 
 ## Banking and payment apps 🏦
 
-There are a ton of questions about this topic, will it work?
-**Short anwser:** YES! Google wallet, banking apps are working without problem!
+There are a ton of questions about this topic, will it work?  
+**Short anwser:** YES! Google wallet, banking apps are working without problem!  
 **Long answer:**
 Apps are apps, you don't need a special device to run them, however there are some requirements, some if not all requires:
 - Google services (OriginOS: ✅)
