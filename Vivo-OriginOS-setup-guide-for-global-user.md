@@ -324,3 +324,56 @@ Apps are apps you dont need a special device to run them, however there are some
 
 So, as long your device have that requirements it doesn't matter if your phone is running OriginOS, Funtouch, OneUI, MIUI, is china based or whatever! Apps are Apps and they don't filter based on phones! Its all about API support!
 
+# Acessories for X200 Ultra ☂️
+
+All accessories are personal taste. I will recommend a few that I find good.
+If link is broken search on Aliexpress for the same keywords, eg: Vivo X200 Ultra NILLKIN
+
+## Cases
+
+- [Original](https://s.click.aliexpress.com/e/_oEgGLQ7)
+- [NILLKIN magsafe](https://s.click.aliexpress.com/e/_opMJjvD) (My choise)
+- [NILLKIN No magsafe!](https://s.click.aliexpress.com/e/_onP18dl) (My choise)
+- [NILLKIN Cam Shield Magsafe](https://s.click.aliexpress.com/e/_omzm1vv)
+- [Generic magsafe, NILLKIN alike](https://s.click.aliexpress.com/e/_opgomzz)
+- [YOUNGKIT magsafe](https://s.click.aliexpress.com/e/_onYmMgx)
+- [Silicone magsafe](https://s.click.aliexpress.com/e/_olc6X5t)
+- [DEFENSE Kevlar magsafe](https://s.click.aliexpress.com/e/_oFTubWF)
+
+## Screen protector
+
+- [SmartDevil Hydrogel Film](https://s.click.aliexpress.com/e/_olNDcUx)
+
+## Camera len protector
+
+Get ready for a tradeoff! Camera protectors will protect BUT take your quality a bit down.
+This is because a perfect protection not exists yet, and they never care to produce one.
+A perfect protection would require expensive coatings to remove flare, instead they are just a cheap temperate glass.
+Coatings are what made lens good and expensive just like normal glasses.
+
+If you careful with your phone you can skip this, but we are never safe, for some is better to use protection and have piece of mind.
+
+- [Metal with cutoffs](https://s.click.aliexpress.com/e/_oovO3zv)
+  - Dust magnet on cutoffs
+  - Reduce the total exposure due the solid black ring
+  - Takes off the visual beauty of your original len
+- [Blueo Glass](https://s.click.aliexpress.com/e/_oluPJPV)
+  - Create lens flare due light propagation and lack of coatings
+  - Flash can introduce extra flare
+
+Get both, try one and another and decide.
+Go with Metal first as it easier to remove and reapply.
+Then apply the Blueo glass if you dislike the metal ring
+
+## Car mount
+
+- [TOPK Magsafe (For air vent)](https://s.click.aliexpress.com/e/_oCELoNd) - Strong and solid, I use this one
+
+## Others
+
+- [EWA MagOne 3rd MagSafe Phone Stand and Ring Holder](https://s.click.aliexpress.com/e/_oELKDxd) - Phone stand and holder, very handy and slim design
+
+## Power banks
+
+- [INIU Cougar P63-E1 Power Bank Smallest 100W 25000mAh](https://eu-main.iniushop.com/products/iniu-cougar-p63-e1-power-bank-smallest-100w-25-000mah)
+- 
