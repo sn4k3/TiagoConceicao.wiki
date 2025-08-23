@@ -377,3 +377,8 @@ Then apply the Blueo glass if you dislike the metal ring
 
 - [INIU Cougar P63-E1 Power Bank Smallest 100W 25000mAh](https://eu-main.iniushop.com/products/iniu-cougar-p63-e1-power-bank-smallest-100w-25-000mah)
 - [INIU Cougar P62-E1 Power Bank Smallest 65W 20000mAh](https://eu-main.iniushop.com/products/iniu-cougar-p62-e1-power-bank-smallest-65w-20-000mah)
+
+## Chargers
+
+- [INIU I624 65W Dual Ports Wall Charger GaN](https://eu-main.iniushop.com/products/iniu-i624-65w-dual-ports-wall-charger-gan-material?variant=44703554175154) - Small and portable
+- [INIU A12-E1 Dual Port Charger 30W](https://eu-main.iniushop.com/products/iniu-powercube-duo-30w-eu-usb-c-charger) - Smaller and portable
