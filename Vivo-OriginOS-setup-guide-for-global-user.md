@@ -296,6 +296,18 @@ The locked apps will show with a locker icon.
 
 Note: By setting High usage doesn't mean app will run all the time, for example, OsmAnd and Google Maps, when you close them they will no longer run in background. The BatteryGuru will trigger periodical updates and use very little mAh. Don't fear to use this option where required BUT absolutely not use when not.
 
+# Charging habits for better battery life
+
+- It's ok to charge whatever you want, if you have 60% but need more capacity for the next day to be safe, don't be afraid to charge it.
+- Don't go below 20%
+- Don't go above 90% for extended period of time
+- Don't use vivo stock charger, it put 50W in normal mode (About 2C) and even worse if you use super fast charge mode at 90W (About 3.5C). Batteries should be charged at 1C to 1.5C, 1C is about 30W (6A) and 1.5C is 45W (9A). Think like your battery is +/- 6000mAh and 6A is 1C, if you attempt to charge at 2C (12000mAh) you are feeding the double of it capacity, it will take it and regulate down when reaching the end but fast charges with high current will degrade your battery overtime, also the charge does not last as long as a slow charge. This is equal to all battery devices, no matter if is a tablet, phone, pc, or car! 
+  - **My recommendation:**
+  - Use slow charge if not in hurry (5V @ 1A to 3A --> 15W) 
+  - Use 9V @ 1.5A to 2A --> 18W
+  - I use a 9V 18W charger from my old Mi8, it already charges very fast and I fell no need to be faster, however you are safe up to 30W (I recommend 24W most) to keep your battery healthy overtime.
+  - Brands don't care about battery life because they dictated that you must use your phone for 1 to 2 years before replacing with new gen. And battery will last that time (Most of the times), but they care about stats and being on top of convenience, which is, charge your phone in a second at the cost of battery.
+
 # FAQS
 
 ## Banking and payment apps
