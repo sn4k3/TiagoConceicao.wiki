@@ -168,8 +168,8 @@ Search for: eSim adapter sim card
 
 - [9esim](https://www.9esim.com)
 - [Aliexpress](https://aliexpress.com/w/wholesale-esim-adapter-sim-card.html?g=y&SearchText=esim+adapter+sim+card&sortType=total_tranpro_desc)
-- [Open Source eSIM Physical Card EasyEUICC](https://aliexpress.com/item/1005008247200608.html)
-- [9eSIM V3](https://aliexpress.com/item/1005008192131209.html)
+- [Aliexpress - Open Source eSIM Physical Card EasyEUICC](https://aliexpress.com/item/1005008247200608.html)
+- [Aliexpress - 9eSIM V3](https://aliexpress.com/item/1005008192131209.html)
 
 # FAQS
 
