@@ -85,7 +85,7 @@
 
 - [Droid-ify](https://github.com/Droid-ify/client/releases/latest) - Open-source store that provide open-source apps, some are not listed in Google Play.
 - [Obtainium](https://github.com/ImranR98/Obtainium) - Download from Droid-ify, updates apps directly from github or other source, for apps that are not listed on any of your stores.
-- Shizuku - Download from Droid-ify, Allow apps to use adb/root privileges and system APIs.
+- [Shizuku](https://shizuku.rikka.app) - Download from Droid-ify, Allow apps to use adb/root privileges and system APIs.
   - Requires adb wifi, follow steps to activate
 - [Canta](https://github.com/samolego/Canta) - Download from Droid-ify, Debloats and uninstall apps.
   - Requires Shizuku and allow Canta on it
