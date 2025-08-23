@@ -1,0 +1,180 @@
+**This guide provides hints and information to setup and polish your first OriginOS device based on global users and X200 Ultra.**
+
+# Here to buy
+
+| Store | EU tax-free | Worldwide tax-free | Warranty |
+| ------------- | :-------------: | :-------------: | :-------------: |
+| [Wondamobile](https://wondamobile.com) | ✅ | ❌ | 1 year (China) |
+| [Tradingshenzhen](https://tradingshenzhen.com) | ✅ | ❌ | 1 year (EU & China) |
+| [Trinity Electronic](https://trinityelectronic.boutir.com) | ❌ | ❌ | 1 year (China) |
+| Aliexpress | ❌ | ❌ | ❌ |
+
+# Not working features
+
+- Google timeline
+- WearOS (Some users report that installing WearOS via vivo store works with Samsung watches)
+- eSim (Workaround)
+- Cell bands ([Check for coverage](https://www.kimovil.com/en/frequency-checker/XX/vivo-x200-ultra))
+  - Select your phone model
+  - Scroll down to country and select your country
+  - You will get a list of providers with supported bands
+
+# First setup
+
+1. Unbox your phone.
+2. If your phone has been setup by seller to install Google Store -> Factory reset / format the phone. (This is to get the first setup experience and configure as desired AND NOT because fear malware/seller manipulation [they are professional and clean]).
+3. Configure the first setup dialog and you wish, read each description and decide for yourself. I recommend to disable most of stuff.
+4. Open Blue Copilot, go to settings, find the option to disable hold power button to trigger and disable it. (This step must be done with the app installed)
+5. On home screen do the zoom-out gesture to present the arrangement.
+6. Select all apps you want to uninstall (It can batch uninstall), that will be most of them. I have kept:
+
+| a | b | c | d | e |
+| :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
+| Weather | Calendar | Clock | Compass | Vivo health |
+| iManager | Calculator | Files | Dialer and Contacts | Jovi InLife |
+| Walkie-Talkie | Remote control | Recorder | Search | Lock |
+| Themes | EasyShare | Cubes | Albuns | |
+
+7. Some apps does not have an icon, go to Settings -> Apps -> Manager.
+8. Find all other hidden apps from vivo or related and uninstall if you feel safe to.
+9. You can do the same with system apps (Show system), search for "vivo" keyword and get rid of a few if able to uninstall, but don't worry much about this step and only do if you know what you are doing.
+10. At this point phone is clean from bloatware!
+11. Go to settings, explore each menu and entry, take your time to read each description and configure all options according your preference. It's important to go sequential and not jump, do this with spare time!
+12. Go to settings, search for: "Google", find the Basic google services and enable.
+13. Go to V-Appstore, search for: "Google play" and install it.
+14. Configure your google account, check for updates and start to install your apps.
+
+# Default apps and recommendations
+
+## My recommendation for default apps (Your may vary)
+
+- Keyboard: [GBoard](https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin)
+- Launcher: Stock (I find it good, no need to have extra launcher)
+- Browser: [Edge](https://play.google.com/store/apps/details?id=com.microsoft.emmx) (Personal)
+- Gallery: [Google Fotos](https://play.google.com/store/apps/details?id=com.google.android.apps.photos) (I use both stock and google fotos)
+- Music: [PowerAudio](https://play.google.com/store/apps/details?id=power.amp.musicplayer.pi.audioplayer)
+- Video: [MX Player](https://play.google.com/store/apps/details?id=com.mxtech.videoplayer.ad)
+- Messages: [Google Messages](https://play.google.com/store/apps/details?id=com.google.android.apps.messaging)
+- Phone: Stock dialer and contacts (Works fine and supports call recording out of the box!)
+- E-mail: [Outlook](https://play.google.com/store/apps/details?id=com.microsoft.office.outlook) or [Gmail](https://play.google.com/store/apps/details?id=com.google.android.gm)
+
+## My recommendation for must-have apps
+
+- ⭐ [Speech Recognition & Synthesis](https://play.google.com/store/apps/details?id=com.google.android.tts) - Required to get the right TTS from apps, like GPS voice instructions. If you use Vivo default you may get only Chinese voice.
+  - After install go to Settings -> Search for: "Text to speech" -> Click on Text to speech output -> And change the default engine to Google
+- [Google](https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox) - News, weather, lens, assistant
+- [Google maps](https://play.google.com/store/apps/details?id=com.google.android.apps.maps)
+- [Google Translator](https://play.google.com/store/apps/details?id=com.google.android.apps.translate) - Better translator, vivo app only do chinese and english.
+- [Google Keep](https://play.google.com/store/apps/details?id=com.google.android.keep) - Better notes with sync.
+- [Google Gemini](https://play.google.com/store/apps/details?id=com.google.android.apps.bard) - AI assistant.
+- [Google Authenticator](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2)
+- [Solid Explorer File Manager](https://play.google.com/store/apps/details?id=pl.solidexplorer2) - best explorer, I have the pro for long time, it allow to  connect to cloud services, network shares and create a FTP server to access your device files via a FTP client, very handy and a must have.
+- [FolderSync](https://play.google.com/store/apps/details?id=dk.tacit.android.foldersync.lite) - Allows to sync files in one-tap, very useful to send all your photos to your PC, you can configure rules, pair syncs, filters, events, etc. For example, in one-tap all photos on DCIM, Screenshots are sent to my PC and get removed from phone, sync to right direction only. Spare a ton of time and remove the need for USB connection.
+- [Health connect](https://play.google.com/store/apps/details?id=com.google.android.apps.healthdata) - If you use fitness apps and trackers install this app to manage, connect and share health data with apps.
+- [Battery Guru](https://play.google.com/store/apps/details?id=com.paget96.batteryguru) - If you want to monitor your battery and app drain, android bulti-in manager is still primitive and not close to what a 3rd party app can offer.
+- [Bitwarden](https://play.google.com/store/apps/details?id=com.x8bit.bitwarden) - Best password manager with sync and auto-fill.
+- [OsmAnd](https://play.google.com/store/apps/details?id=net.osmand) - Best offline map and GPS you can have, but complex need a learning curve.
+
+## Premium Apps
+
+- [Motion Camera Pro](https://play.google.com/store/apps/details?id=com.motioncam.pro) - If you want to unlock full RAW video capabilities and/or LOG with LUT, this unlock your camera to maximum potential but require post-process and lots of space. This also have some draw backs as it bypass all hardware "goodies". [Sample vlog](https://www.youtube.com/watch?v=pZVnaPboTIQ).
+
+## Outside Google-play
+
+- [Droid-ify](https://github.com/Droid-ify/client/releases/latest) - Open-source store that provide open-source apps, some are not listed in Google Play.
+- [Obtainium](https://github.com/ImranR98/Obtainium) - Download from Droid-ify, updates apps directly from github or other source, for apps that are not listed on any of your stores.
+- Shizuku - Download from Droid-ify, Allow apps to use adb/root privileges and system APIs.
+  - Requires adb wifi, follow steps to activate
+- [Canta](https://github.com/samolego/Canta) - Download from Droid-ify, Debloats and uninstall apps.
+  - Requires Shizuku and allow Canta on it
+- [WiFiList](https://github.com/jaredcat/WiFiList) - Show stored wifi passwords
+  - Requires Obtainium
+  - Open Obtainium
+  - Click "Add app"
+  - On URL input: https://github.com/jaredcat/WiFiList
+  - Click Add
+  - Install
+
+
+# Recommended settings:
+
+## Battery
+
+- Go to Settings
+- Battery
+- Battery saver management (1st option)
+- Activate "Auto saver" (1st option)
+- 20% threshold
+- Disable "auto exit from battery saver" (2nd option)
+- Disable "Reduce screen lock time" (3rd option)
+- Enable "Reduce to 60Hz" (4th option)
+- Disable "Turn on dark mode" (5th option)
+- Enable "Optimize during sleep" (Last option)
+
+Turn on battery saver all the time, this will give more battery life and cap CPU and GPU, making phone cooler and long lasting.
+
+***
+
+- Go to Settings
+- Battery
+- Battery state and charging (2nd option)
+- Optimize battery charging (1st option)
+- Set to 80% or 85%
+
+This will keep your battery to your set level instead of 100%, will prolong the battery life overtime.
+Sometimes the threshold is not respected, maybe phone detects that it's time to do a full charge or some bug, still don't worry about that, most of the times it will stop at your threshold.
+
+
+## Screen
+
+- Go to Settings
+- Screen and light
+  - Resolution: HD (UHD overkill and eats battery)
+  - Go back
+- Screen framerate
+  - Adaptative (If you want adaptative framerate) Sometimes the selection of framerate is not ideal, eg: I found it set 60Hz on youtube while seeing 24p content.
+  - Normal (My recommendation, 60Hz), it still adapt to lower if required, and work best, for last youtube example, it set to 30Hz while seeing 24p content, which is more correct than the 60Hz of the adaptative. It also work best with auto light sensor, adaptative get me 120Hz on idle content while 60Hz produces 1Hz in such conditions which is the correct!
+  - NOTE: Ideal framerate comes from the app, if you select 120Hz and app don't have enough frames to display it will render less frames and not make use of the 120Hz. The 120Hz is also not noticable most of time and for most people, the benefits are low and you will consume more battery. As 60Hz is more than enought and behaves better than adaptative, I recommend to use it.
+  - Adaptative wins if you do lots of scrolling.
+
+## Passwords autofill
+
+- Go to Settings
+- Search for: "Autofill" or "password"
+- Find: "Autofill services"
+- Change the default to Google
+
+
+# Left homepage
+
+I recommend to clean and have only the essential:
+
+![Screenshot_20250823_172929](https://github.com/user-attachments/assets/c3f6b6f3-f2c3-4eae-9135-17da3e85a6ce)
+
+# Workarounds
+
+## eSim
+
+While native eSim is not supported on OriginOS, you can buy a eSim adaptor and use it like regular sim card.
+Search for: eSim adapter sim card
+
+- [9esim](https://www.9esim.com)
+- [Aliexpress](https://aliexpress.com/w/wholesale-esim-adapter-sim-card.html?g=y&SearchText=esim+adapter+sim+card&sortType=total_tranpro_desc)
+- [Open Source eSIM Physical Card EasyEUICC](https://aliexpress.com/item/1005008247200608.html)
+- [9eSIM V3](https://aliexpress.com/item/1005008192131209.html)
+
+# FAQS
+
+## Banking and payment apps
+
+There are ton of questions about this topic, will it work?
+Short anwser: YES! Google wallet, banking apps are working without problem!
+
+Apps are apps you dont need a special device to run them, however there are some requirements, some if not all requires:
+- Google services (OriginOS: ✅)
+- A passed Google Play Integrity (Apply to trial updates of originOS will/may break this integrity, use only stable versions!) (OriginOS: ✅)
+- Non rooted device (You can't root vivo) (OriginOS: ✅)
+- NFC (If you want wireless payments), modern phones all have NFC. (Vivo X100, X200, etc ✅)
+
+So, as long your device have that requirements it doesn't matter if your phone is running OriginOS, Funtouch, OneUI, MIUI, is china based or whatever! Apps are Apps and they don't filter based on phones! Its all about API support!
+
