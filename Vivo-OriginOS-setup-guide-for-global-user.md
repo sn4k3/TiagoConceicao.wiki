@@ -75,6 +75,7 @@
 - [Battery Guru](https://play.google.com/store/apps/details?id=com.paget96.batteryguru) - If you want to monitor your battery and app drain, android bulti-in manager is still primitive and not close to what a 3rd party app can offer.
 - [Bitwarden](https://play.google.com/store/apps/details?id=com.x8bit.bitwarden) - Best password manager with sync and auto-fill.
 - [OsmAnd](https://play.google.com/store/apps/details?id=net.osmand) - Best offline map and GPS you can have, but complex need a learning curve.
+- [GrayJay](https://grayjay.app) - Alternative to Youtube, opensource, privacy focus, premium features like download and offline view, works with multiple sources (YoutTube, Spotify, SoundCloud, etc.)
 
 ## Premium Apps
 
