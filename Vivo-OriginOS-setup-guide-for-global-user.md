@@ -13,7 +13,7 @@
 
 - Google timeline
 - WearOS (Some users report that installing WearOS via vivo store works with Samsung watches)
-- eSim (Workaround)
+- eSim ([Workaround](https://github.com/sn4k3/TiagoConceicao/wiki/Vivo-OriginOS-setup-guide-for-global-user#esim))
 - Cell bands ([Check for coverage](https://www.kimovil.com/en/frequency-checker/XX/vivo-x200-ultra))
   - Select your phone model
   - Scroll down to country and select your country
