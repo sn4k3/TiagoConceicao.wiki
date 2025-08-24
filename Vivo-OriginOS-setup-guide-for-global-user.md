@@ -337,6 +337,13 @@ Not possible.
 - Put the shortcut on home screen for easy access.
 - Open it when you want to access the Google Discovery.
 
+## How to change stock Launcher
+
+- Create and login with vivo account
+- Install your Launcher
+- Go to Launcher app settings and set permissions and high battery usage
+- Go to Settings -> Apps -> Default apps and select your Launcher
+
 ## Where can I ask or suggest things about this guide
 
 - [Reddit](https://www.reddit.com/r/Vivo/comments/1my9gwy/guide_originos_setup_for_global_user)
