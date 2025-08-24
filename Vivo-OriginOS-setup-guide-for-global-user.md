@@ -527,5 +527,5 @@ Then apply the Blueo glass if you dislike the metal ring
 ## Cables
 
 - Any good USB cable will do, however I recommend investing in at least 100W cables for the future and compatible with high power devices such as laptops.
-- Make sure you buy USB cables with e-marker chip, so they can go from 65W to 240W
+- Make sure you buy USB cables with e-marker chip, so they can go from 65W to 240W (PD / Power Delivery)
 - Never buy flat cables!
