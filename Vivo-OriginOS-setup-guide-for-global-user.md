@@ -523,3 +523,9 @@ Then apply the Blueo glass if you dislike the metal ring
 
 - [INIU I624 65W Dual Ports Wall Charger GaN](https://eu-main.iniushop.com/products/iniu-i624-65w-dual-ports-wall-charger-gan-material?variant=44703554175154) - Small and portable
 - [INIU A12-E1 Dual Port Charger 30W](https://eu-main.iniushop.com/products/iniu-powercube-duo-30w-eu-usb-c-charger) - Smaller and portable
+
+## Cables
+
+- Any good USB cable will do, however I recommend investing in at least 100W cables for the future and compatible with high power devices such as laptops.
+- Make sure you buy USB cables with e-marker chip, so they can go from 65W to 240W
+- Never buy flat cables!
