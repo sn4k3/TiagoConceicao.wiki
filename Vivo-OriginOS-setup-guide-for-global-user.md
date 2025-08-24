@@ -13,6 +13,7 @@
 
 - Google Timeline
 - Google Earthquake Alerts
+- Google Discovery on home screen
 - Google Maps - Live View Augmented Reality Walking Directions
 - "Ok Google" voice activation
 - Hold power button to trigger your AI
@@ -327,6 +328,11 @@ Apps are apps, you don't need a special device to run them, however there are so
 - NFC (If you want wireless payments), modern phones all have NFC. (Vivo X100, X200, etc ✅)
 
 So, as long your device have that requirements it doesn't matter if your phone is running OriginOS, Funtouch, OneUI, MIUI, is china based or whatever! Apps are Apps and they don't filter based on phones! Its all about API support!
+
+## Google Discovery on home screen
+
+Not possible.
+**Workaround:** Install [Google](https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox) app, put the shortcut on home screen to easy access. Open it when you want to access the Google Discovery.
 
 ## Where can I ask or suggest things about this guide
 
