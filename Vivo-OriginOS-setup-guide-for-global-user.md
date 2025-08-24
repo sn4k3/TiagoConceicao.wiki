@@ -13,13 +13,25 @@
 
 - Google Timeline
 - Google Earthquake Alerts
-- Google Discovery on home screen
-- Google Maps - Live View Augmented Reality Walking Directions
+- Google Discovery on home screen (Workaround) 🪛
+  - Install [Google](https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox)
+  - Put the shortcut on home screen for easy access.
+  - Open it when you want to access the Google Discovery.
+- Google Maps - Live View Augmented Reality Walking Directions (Workaround) 🪛
+  - Open "V-Appstore"
+  - Search for: "Google AR"
+  - Update: "Google Play Services for AR"
+  - After that, the option is available on Google Maps
 - "Ok Google" voice activation
 - Hold power button to trigger your AI
 - Double click power to trigger your wallet app
 - WearOS (Some users report that installing WearOS via vivo store works with Samsung watches)
-- eSim ([Workaround](#esim))
+- esim (Workaround) 🪛
+  - While native eSim is not supported on OriginOS, you can buy an esim adaptor and use it like regular sim card. Search for: eSim adapter sim card
+  - [9esim](https://www.9esim.com)
+  - [Aliexpress](https://aliexpress.com/w/wholesale-esim-adapter-sim-card.html?g=y&SearchText=esim+adapter+sim+card&sortType=total_tranpro_desc)
+  - [Aliexpress - Open Source eSIM Physical Card EasyEUICC](https://aliexpress.com/item/1005008247200608.html)
+  - [Aliexpress - 9eSIM V3](https://aliexpress.com/item/1005008192131209.html)
 - Windows Phone Link screen mirroring
 - Chromebook's Phone Hub for mirroring phone apps to use on your Chromebook
 - Cell bands ([Check for coverage](https://www.kimovil.com/en/frequency-checker/XX/vivo-x200-ultra))
@@ -247,19 +259,7 @@ To correct register a vivo account it must be done on china website, china regio
 - Sync/backup some data, apps and device settings
 - Able to change default Launcher
 
-# Workarounds 🔧
-
-## eSim
-
-While native eSim is not supported on OriginOS, you can buy a eSim adaptor and use it like regular sim card.
-Search for: eSim adapter sim card
-
-- [9esim](https://www.9esim.com)
-- [Aliexpress](https://aliexpress.com/w/wholesale-esim-adapter-sim-card.html?g=y&SearchText=esim+adapter+sim+card&sortType=total_tranpro_desc)
-- [Aliexpress - Open Source eSIM Physical Card EasyEUICC](https://aliexpress.com/item/1005008247200608.html)
-- [Aliexpress - 9eSIM V3](https://aliexpress.com/item/1005008192131209.html)
-
-## Circle to search / AI Assistant
+# Circle to search / AI Assistant
 
 If you want to circle to search and AI trigger with gestures, [read here](https://www.reddit.com/r/Vivo/comments/1kn3xdx/guide_google_assistant_on_cn_rom)
 Otherwise, continue in this guide:
@@ -451,14 +451,6 @@ Apps are apps, you don't need a special device to run them, however there are so
 - NFC (If you want wireless payments), modern phones all have NFC. (Vivo X100, X200, etc ✅)
 
 So, as long your device have that requirements it doesn't matter if your phone is running OriginOS, Funtouch, OneUI, MIUI, is china based or whatever! Apps are Apps and they don't filter based on phones! Its all about API support!
-
-## Google Discovery on home screen
-
-Not possible.  
-**Workaround:** 
-- Install [Google](https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox)
-- Put the shortcut on home screen for easy access.
-- Open it when you want to access the Google Discovery.
 
 ## How to change stock Launcher
 
