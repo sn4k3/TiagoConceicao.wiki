@@ -137,7 +137,7 @@ This will keep your battery to your set level instead of 100%, will prolong the 
 Sometimes the threshold is not respected, maybe phone detects that it's time to do a full charge or some bug, still don't worry about that, most of the times it will stop at your threshold.
 
 
-## Screen 
+## Screen 📱
 
 - Go to Settings
 - Screen and light
