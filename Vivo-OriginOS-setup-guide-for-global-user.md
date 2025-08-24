@@ -221,6 +221,25 @@ You need Shizuku and Canta for this step.
 }
 ```
 
+# Vivo account
+
+While you can create and use a vivo account with google sign-in and email under EU website, that will prevent the use of all features of a vivo account under OriginOS.  
+To correct register a vivo account it must be done on china website, china region and while using a china VPN.
+
+1. If you already have a vivo account with your phone number but created outside china region, login and request account deletion
+2. Go to https://passport.vivo.com.cn, use browser page translation
+3. Register new account
+4. Region: China
+5. Input your phone number
+6. Get verification code. If code never arrives you need a VPN with china IP (Required in my case), get one and re-do from 2.
+7. After account creation setup your email and security 
+8. Login with your account on phone settings (No VPN was required in this case)
+9. Explore all settings under vivo account and configure as your preference
+10. Enjoy vivo account benefits
+
+- [Vivo find my phone](https://find.vivo.com.cn/findphone/bound)
+- [Vivo cloud](https://pc.vivo.com.cn/suite?origin=cloudWeb#/cloudService)
+
 # Workarounds 🔧
 
 ## eSim
