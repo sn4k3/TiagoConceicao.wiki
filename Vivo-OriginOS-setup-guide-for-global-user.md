@@ -331,8 +331,11 @@ So, as long your device have that requirements it doesn't matter if your phone i
 
 ## Google Discovery on home screen
 
-Not possible.
-**Workaround:** Install [Google](https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox) app, put the shortcut on home screen to easy access. Open it when you want to access the Google Discovery.
+Not possible.  
+**Workaround:** 
+- Install [Google](https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox)
+- Put the shortcut on home screen for easy access.
+- Open it when you want to access the Google Discovery.
 
 ## Where can I ask or suggest things about this guide
 
