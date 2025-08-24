@@ -240,6 +240,13 @@ To correct register a vivo account it must be done on china website, china regio
 - [Vivo find my phone](https://find.vivo.com.cn/findphone/bound)
 - [Vivo cloud](https://pc.vivo.com.cn/suite?origin=cloudWeb#/cloudService)
 
+## Benefits
+
+- Vivo find my phone, but google find also works
+- Lock device in case of lost
+- Sync/backup some data, apps and device settings
+- Able to change default Launcher
+
 # Workarounds 🔧
 
 ## eSim
