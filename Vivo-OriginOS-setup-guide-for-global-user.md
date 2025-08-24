@@ -11,13 +11,16 @@
 
 # Not working features 🚫
 
-- Google timeline
+- Google Timeline
 - Google Earthquake Alerts
+- Google Maps - Live View Augmented Reality Walking Directions
 - "Ok Google" voice activation
 - Hold power button to trigger your AI
 - Double click power to trigger your wallet app
 - WearOS (Some users report that installing WearOS via vivo store works with Samsung watches)
 - eSim ([Workaround](https://github.com/sn4k3/TiagoConceicao/wiki/Vivo-OriginOS-setup-guide-for-global-user#esim))
+- Windows Phone Link screen mirroring
+- Chromebook's Phone Hub for mirroring phone apps to use on your Chromebook
 - Cell bands ([Check for coverage](https://www.kimovil.com/en/frequency-checker/XX/vivo-x200-ultra))
   - Select your phone model
   - Scroll down to country and select your country
