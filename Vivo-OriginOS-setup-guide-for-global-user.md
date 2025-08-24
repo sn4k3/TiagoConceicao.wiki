@@ -227,7 +227,7 @@ While you can create and use a vivo account with google sign-in and email under 
 To correct register a vivo account it must be done on china website, china region and while using a china VPN.
 
 1. If you already have a vivo account with your phone number but created outside china region, login and request account deletion
-2. Go to https://passport.vivo.com.cn, use browser page translation
+2. Go to https://passport.vivo.com.cn and use browser page translation
 3. Register new account
 4. Region: China
 5. Input your phone number
@@ -358,7 +358,7 @@ Not possible.
 
 ## How to change stock Launcher
 
-- Create and login with vivo account
+- [Create and login with vivo account](https://github.com/sn4k3/TiagoConceicao/wiki/Vivo-OriginOS-setup-guide-for-global-user#vivo-account)
 - Install your Launcher
 - Go to Launcher app settings and [set permissions and high battery usage](https://github.com/sn4k3/TiagoConceicao/wiki/Vivo-OriginOS-setup-guide-for-global-user#background-usage-%EF%B8%8F)
 - Go to Settings -> Apps -> Default apps and select your Launcher
