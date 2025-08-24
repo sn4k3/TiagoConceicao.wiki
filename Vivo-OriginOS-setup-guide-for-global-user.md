@@ -27,7 +27,8 @@
 - Double click power to trigger your wallet app
 - WearOS (Some users report that installing WearOS via vivo store works with Samsung watches)
 - esim (Workaround) 🪛
-  - While native eSim is not supported on OriginOS, you can buy an esim adaptor and use it like regular sim card. Search for: eSim adapter sim card
+  - While native eSim is not supported on OriginOS, you can buy an esim adaptor and use it like regular sim card
+  - Search for: eSim adapter sim card
   - [9esim](https://www.9esim.com)
   - [Aliexpress](https://aliexpress.com/w/wholesale-esim-adapter-sim-card.html?g=y&SearchText=esim+adapter+sim+card&sortType=total_tranpro_desc)
   - [Aliexpress - Open Source eSIM Physical Card EasyEUICC](https://aliexpress.com/item/1005008247200608.html)
