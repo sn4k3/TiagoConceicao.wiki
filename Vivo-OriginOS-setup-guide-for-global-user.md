@@ -340,6 +340,10 @@ Note: By setting High usage doesn't mean app will run all the time, for example,
   - I use a 9V 18W charger from my old Mi8, it already charges very fast and I fell no need to be faster, however you are safe up to 30W (I recommend 24W max) to keep your battery healthy overtime.
   - Brands don't care about battery life because they dictated that you must use your phone for 1 to 2 years before replacing with new gen. And battery will last that time (Most of the times), but they care about stats and being on top of convenience, which is, charge your phone in a second at the cost of battery.
 
+# Backup and restore 📦
+
+If you sign in with proper vivo account you have phone backup just like google do
+
 # FAQS ❓
 
 ## Banking and payment apps 🏦
@@ -365,7 +369,7 @@ Not possible.
 
 ## How to change stock Launcher
 
-- [Create and login with vivo account](https://github.com/sn4k3/TiagoConceicao/wiki/Vivo-OriginOS-setup-guide-for-global-user#vivo-account)
+- [Create and login with vivo account](#vivo-account)
 - Install your Launcher
 - Go to Launcher app settings and [set permissions and high battery usage](https://github.com/sn4k3/TiagoConceicao/wiki/Vivo-OriginOS-setup-guide-for-global-user#background-usage-%EF%B8%8F)
 - Go to Settings -> Apps -> Default apps and select your Launcher
