@@ -19,7 +19,7 @@
 - Hold power button to trigger your AI
 - Double click power to trigger your wallet app
 - WearOS (Some users report that installing WearOS via vivo store works with Samsung watches)
-- eSim ([Workaround](https://github.com/sn4k3/TiagoConceicao/wiki/Vivo-OriginOS-setup-guide-for-global-user#esim))
+- eSim ([Workaround](#esim))
 - Windows Phone Link screen mirroring
 - Chromebook's Phone Hub for mirroring phone apps to use on your Chromebook
 - Cell bands ([Check for coverage](https://www.kimovil.com/en/frequency-checker/XX/vivo-x200-ultra))
@@ -342,7 +342,99 @@ Note: By setting High usage doesn't mean app will run all the time, for example,
 
 # Backup and restore 📦
 
-If you sign in with proper vivo account you have phone backup just like google do
+## Vivo account
+
+If you sign in with a proper [vivo account](#vivo-account) you will have phone backup on the cloud just like google do.  
+**This means:**
+- Albums (I recommend this disabled and use google fotos instead)
+- Local contacts (Only save local contacts, ie: contacts saved on google will not be sync)
+- Call logs 
+- Call records
+- Messages
+- Local calendar (Only save local events, events saved on google will not be sync)
+- Audio
+- Documents
+- Notes
+- Clock
+- Weather
+- Browser
+- Other vivo applications you might have
+- Passwords (Only save passwords from vivo stock password bank)
+- WiFi & Bluetooth
+- System data and settings
+- Applications (Without data)
+
+**The drawbacks:**
+- Won't backup application data, it will reinstall apps without data = fresh start
+- Won't backup your phone internal data/files = fresh start / clean storage
+
+## OTG Backup
+
+To overcome the drawbacks or if you don't use a vivo account there's a solution, using a pen drive to backup your phone!  
+This is called the OTG backup and will give you more options and control over the backup and restore.  
+**This includes:**
+- Backup application data (You can select individual apps and whatever to backup its data or not)
+- Backup internal storage (I recommend pruning it first)
+
+**The drawbacks:**
+- When you backup, the system will unpack most of your folders, you will lose all organization. I recommend taking screenshots of all your home screen and each folder as well to put it back again
+- Restore don't restore your home folders, just follow the screenshot advice
+- Not every setting is restored, there are a few that you still need to reapply
+- Some apps doesn't like to have it data restored, for that ones you need to go to app settings and clear the app data (Fresh start)
+
+### Requirements
+
+(Or)
+- USB-C pen drive (Use a reputable, quality and fast pen with high storage space)
+  - SanDisk Ultra Dual USB Type-C
+  - SanDisk Ultra Dual Drive Go USB Type-C
+  - SanDisk Ultra Slider Drive USB Type-C
+  - Lexar JumpDrive D400
+  - PNY Duo Link
+  - TeamGroup X1 Max
+  - Transcend ESD310
+  - SSK Dual USB-C Drive
+- USB-A pen drive with USB-A to USB-C adaptor
+  - Kingston DataTraveler Max
+  - PNY 512 GB Pro Elite V3 
+  - Buffalo SSD-PUT
+  - Kingston DataTraveler Exodia 
+  - SanDisk Extreme Pro
+  - Samsung Fit Plus
+- External SSD (SATA or NVME) with USB-C
+  - Kingston DataTraveler Max
+  - Adata SC750
+  - Adata Elite UE800
+  - SK Hynix Tube T31
+
+### How to backup
+
+- Insert your external device on phone USB-C
+- Go to Settings
+- System Management and upgrade
+- Backup and restore
+- Backup to OTG storage
+- New backup
+- Go in every section and select the items you want to backup
+- Click on "Start backup"
+- Done
+
+### How to restore
+
+- Insert your external device on phone USB-C
+- Go to Settings
+- System Management and upgrade
+- Backup and restore
+- Backup to OTG storage
+- Click on your restore entry
+- Select the things you want to restore
+- Click on "Start restore"
+- Done
+
+## Things to keep in mind
+
+- Restore don't remove apps, you need to start over from the bloatware section
+- Do the OTG restore after cleaning the bloatware!
 
 # FAQS ❓
 
@@ -371,7 +463,7 @@ Not possible.
 
 - [Create and login with vivo account](#vivo-account)
 - Install your Launcher
-- Go to Launcher app settings and [set permissions and high battery usage](https://github.com/sn4k3/TiagoConceicao/wiki/Vivo-OriginOS-setup-guide-for-global-user#background-usage-%EF%B8%8F)
+- Go to Launcher app settings and [set permissions and high battery usage](#background-usage-%EF%B8%8F)
 - Go to Settings -> Apps -> Default apps and select your Launcher
 
 ## Where can I ask or suggest things about this guide
