@@ -27,7 +27,7 @@
   - Scroll down to country and select your country
   - You will get a list of providers with supported bands
 
-# First setup 
+# First setup ⚙
 
 1. Unbox your phone.
 2. If your phone has been setup by seller to install Google Store -> Factory reset / format the phone. (This is to get the first setup experience and configure as desired AND NOT because fear malware/seller manipulation [they are professional and clean]).
