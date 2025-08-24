@@ -398,7 +398,7 @@ This is called the OTG backup and will give you more options and control over th
   - SSK Dual USB-C Drive
 - USB-A pen drive with USB-A to USB-C adaptor
   - Kingston DataTraveler Max
-  - PNY 512 GB Pro Elite V3 
+  - PNY Pro Elite V3 
   - Buffalo SSD-PUT
   - Kingston DataTraveler Exodia 
   - SanDisk Extreme Pro
