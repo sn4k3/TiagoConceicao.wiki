@@ -382,7 +382,7 @@ This is called the OTG backup and will give you more options and control over th
 - Not every setting is restored, there are a few that you still need to reapply
 - Some apps doesn't like to have it data restored, for that ones you need to go to app settings and clear the app data (Fresh start)
 
-### Requirements
+### Requirements:
 
 (Or)
 - USB-C pen drive (Use a reputable, quality and fast pen with high storage space)
@@ -407,7 +407,7 @@ This is called the OTG backup and will give you more options and control over th
   - Adata Elite UE800
   - SK Hynix Tube T31
 
-### How to backup
+### How to backup:
 
 - Insert your external device on phone USB-C
 - Go to Settings
@@ -419,7 +419,7 @@ This is called the OTG backup and will give you more options and control over th
 - Click on "Start backup"
 - Done
 
-### How to restore
+### How to restore:
 
 - Insert your external device on phone USB-C
 - Go to Settings
