@@ -346,8 +346,8 @@ If link is broken search on Aliexpress for the same keywords, eg: Vivo X200 Ultr
 ## Cases
 
 - [Original](https://s.click.aliexpress.com/e/_oEgGLQ7)
-- [NILLKIN magsafe](https://s.click.aliexpress.com/e/_opMJjvD) (My choise)
-- [NILLKIN No magsafe!](https://s.click.aliexpress.com/e/_onP18dl) (My choise)
+- [NILLKIN magsafe](https://s.click.aliexpress.com/e/_opMJjvD) (My choice)
+- [NILLKIN No magsafe!](https://s.click.aliexpress.com/e/_onP18dl)
 - [NILLKIN Cam Shield Magsafe](https://s.click.aliexpress.com/e/_omzm1vv)
 - [Generic magsafe, NILLKIN alike](https://s.click.aliexpress.com/e/_opgomzz)
 - [YOUNGKIT magsafe](https://s.click.aliexpress.com/e/_onYmMgx)
