@@ -341,7 +341,7 @@ Not possible.
 
 - Create and login with vivo account
 - Install your Launcher
-- Go to Launcher app settings and set permissions and high battery usage
+- Go to Launcher app settings and [set permissions and high battery usage](https://github.com/sn4k3/TiagoConceicao/wiki/Vivo-OriginOS-setup-guide-for-global-user#background-usage-%EF%B8%8F)
 - Go to Settings -> Apps -> Default apps and select your Launcher
 
 ## Where can I ask or suggest things about this guide
