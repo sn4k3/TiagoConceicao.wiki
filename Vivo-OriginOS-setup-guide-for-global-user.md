@@ -406,6 +406,7 @@ This is called the OTG backup and will give you more options and control over th
   - Adata SC750
   - Adata Elite UE800
   - SK Hynix Tube T31
+  - Hagibis MC100 Pro Magnetic M.2 2230 NVMe (Good investment if you plan to use Motion Camera Pro with RAW videos)
 
 ### How to backup:
 
