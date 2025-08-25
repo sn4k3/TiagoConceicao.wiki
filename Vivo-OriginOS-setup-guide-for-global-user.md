@@ -162,6 +162,14 @@ Sometimes the threshold is not respected, maybe phone detects that it's time to 
   - NOTE: Ideal framerate comes from the app, if you select 120Hz and app don't have enough frames to display it will render less frames and not make use of the 120Hz. The 120Hz is also not noticable most of time and for most people, the benefits are low and you will consume more battery. As 60Hz is more than enought and behaves better than adaptative, I recommend to use it.
   - Adaptative wins if you do lots of scrolling.
 
+I find the default graphics and text size too big, distracting, and harder to read, it wastes a portion of your screen and looks like for the 3rd age...  
+If you like me and want more compact design, try:
+
+- Go to Settings
+- Screen and light
+- Screen size
+- Set to: Small (2nd dot)
+
 ## Passwords autofill 🔑
 
 - Go to Settings
