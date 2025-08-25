@@ -502,7 +502,7 @@ If you careful with your phone you can skip this, but we are never safe, for som
 
 - [Metal with cutoffs](https://s.click.aliexpress.com/e/_oovO3zv)
   - Dust magnet on cutoffs
-  - Reduce the total exposure due the solid black ring
+  - Reduce the total exposure due the solid black ring: The huge raw len is one piece glass, light propagate on glass, when you put a solid piece over it you create a shadow and taking that extra light. The height of piece can also reduce the incoming light depending on the angle of the source. It's not a huge difference, but that made me remove that exact protection because I was noticing darker photos with impacted details. At day light is barely noticeable, but night photos are easy to spot. I made fotos of before and after with same subject: Vibrant Flower in sunny day, and I was disappointed by the difference of using the cover.
   - Takes off the visual beauty of your original len
 - [Blueo Glass](https://s.click.aliexpress.com/e/_oluPJPV)
   - Create lens flare due light propagation and lack of coatings
