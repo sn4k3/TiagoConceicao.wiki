@@ -463,6 +463,10 @@ So, as long your device have that requirements it doesn't matter if your phone i
 - Go to Launcher app settings and [set permissions and high battery usage](#background-usage-%EF%B8%8F)
 - Go to Settings -> Apps -> Default apps and select your Launcher
 
+## How to Install Custom Themes & Fonts
+
+- [Reddit Guide](https://www.reddit.com/r/Vivo/comments/1lwajr2/guide_how_to_install_custom_themes_fonts_for)
+
 ## Where can I ask or suggest things about this guide
 
 - [Reddit](https://www.reddit.com/r/Vivo/comments/1my9gwy/guide_originos_setup_for_global_user)
