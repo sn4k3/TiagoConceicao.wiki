@@ -479,6 +479,14 @@ So, as long your device have that requirements it doesn't matter if your phone i
 
 - [Reddit](https://www.reddit.com/r/Vivo/comments/1my9gwy/guide_originos_setup_for_global_user)
 
+## How to recover uninstalled system apps
+
+- Settings
+- Apps
+- Recover System Apps
+- Select the ones you want to recover
+- Done
+
 # Acessories for X200 Ultra ☂️
 
 All accessories are personal taste. I will recommend a few that I find good.
