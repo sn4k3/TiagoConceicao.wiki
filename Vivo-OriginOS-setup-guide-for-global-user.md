@@ -33,7 +33,7 @@
   - [Aliexpress](https://aliexpress.com/w/wholesale-esim-adapter-sim-card.html?g=y&SearchText=esim+adapter+sim+card&sortType=total_tranpro_desc)
   - [Aliexpress - Open Source eSIM Physical Card EasyEUICC](https://aliexpress.com/item/1005008247200608.html)
   - [Aliexpress - 9eSIM V3](https://aliexpress.com/item/1005008192131209.html)
-- Windows Phone Link screen mirroring & shared clipboard
+- Windows Phone Link screen mirroring & shared clipboard (Alternative: [Sefirah](https://github.com/shrimqy/Sefirah))
 - Chromebook's Phone Hub for mirroring phone apps to use on your Chromebook
 - Cell bands ([Check for coverage](https://www.kimovil.com/en/frequency-checker/XX/vivo-x200-ultra))
   - Select your phone model
