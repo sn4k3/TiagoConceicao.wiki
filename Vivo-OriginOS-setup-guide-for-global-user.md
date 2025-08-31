@@ -1,6 +1,6 @@
 **This guide provides hints and information to setup and polish your first OriginOS device based on global users and X200 Ultra.**
 
-# Here to buy 🛒
+# Where to buy 🛒
 
 | Store | EU tax-free | Worldwide tax-free | Warranty |
 | ------------- | :-------------: | :-------------: | :-------------: |
