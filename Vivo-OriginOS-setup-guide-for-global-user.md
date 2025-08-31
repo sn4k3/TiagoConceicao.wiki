@@ -498,7 +498,7 @@ Here a workaround:
 - Go back to main UI
 - Click on central (I) button and make sure the "Global equalizer" is shown/selected
 - Click the 3 dots and import the file: [Vivo X200 Ultra - sn4k3.json](https://github.com/user-attachments/files/22062668/Vivo.X200.Ultra.-.sn4k3.json)
-- Select the imported file
+- Select the imported profile "Vivo X200 Ultra" 
 - Click and hold the profile, click on Assign, select "Loud-Speakers" and OK
 - Done, you can now play a music and click "Equ" to enable/disable equalizer to hear the difference.
 - Feel free to tune at your will
