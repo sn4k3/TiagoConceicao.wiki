@@ -11,7 +11,7 @@
 
 # Not working features 🚫
 
-- Google Timeline
+- [Google Timeline](https://www.google.com/maps/timeline)
 - Google Earthquake Alerts
 - Google Discovery on home screen (Workaround) 🪛
   - Install [Google](https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox)
