@@ -105,6 +105,7 @@
 
 - [Motion Camera Pro](https://play.google.com/store/apps/details?id=com.motioncam.pro) - If you want to unlock full RAW video capabilities and/or LOG with LUT, this unlock your camera to maximum potential but require post-process and lots of space. This also have some draw backs as it bypass all hardware "goodies". [Sample vlog](https://www.youtube.com/watch?v=pZVnaPboTIQ).
 - [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm) - Automate and schedule actions and workflows on your device.
+- [Poweramp Equalizer](https://play.google.com/store/apps/details?id=com.maxmpz.equalizer) - Equalize speaker for better sound.
 
 ## Outside Google-play
 
@@ -475,10 +476,6 @@ So, as long your device have that requirements it doesn't matter if your phone i
 
 - [Reddit Guide](https://www.reddit.com/r/Vivo/comments/1lwajr2/guide_how_to_install_custom_themes_fonts_for)
 
-## Where can I ask or suggest things about this guide
-
-- [Reddit](https://www.reddit.com/r/Vivo/comments/1my9gwy/guide_originos_setup_for_global_user)
-
 ## How to recover uninstalled system apps
 
 - Settings
@@ -486,6 +483,35 @@ So, as long your device have that requirements it doesn't matter if your phone i
 - Recover System Apps
 - Select the ones you want to recover
 - Done
+
+## Phone speakers are bad 🔊
+
+Here a workaround:
+
+- Download [Poweramp Equalizer](https://play.google.com/store/apps/details?id=com.maxmpz.equalizer)
+- Go app settings / information
+  - Enable Autorun
+  - Enable high battery usage in background
+- Open app
+- Go to settings
+  - Enable "Global Equalizer" 
+- Go back to main UI
+- Click on central (I) button and make sure the "Global equalizer" is shown/selected
+- Click the 3 dots and import the file: [Vivo X200 Ultra - sn4k3.json](https://github.com/user-attachments/files/22062668/Vivo.X200.Ultra.-.sn4k3.json)
+- Select the imported file
+- Click and hold the profile, click on Assign, select "Loud-Speakers" and OK
+- Done, you can now play a music and click "Equ" to enable/disable equalizer to hear the difference.
+- Feel free to tune at your will
+- Go to recent open apps and lock the Equalizer so it never closes unless you do.
+
+In the end it should look like this:
+
+![Screenshot_20250831_053952](https://github.com/user-attachments/assets/4dffa912-9c82-49f5-94a4-9bd57f43ccd0)
+
+
+## Where can I ask or suggest things about this guide ❔
+
+- [Reddit](https://www.reddit.com/r/Vivo/comments/1my9gwy/guide_originos_setup_for_global_user)
 
 # Acessories for X200 Ultra ☂️
 
