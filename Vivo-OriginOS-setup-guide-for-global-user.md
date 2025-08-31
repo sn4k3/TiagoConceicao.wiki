@@ -69,15 +69,15 @@
 
 ## My recommendation for default apps (Your may vary)
 
-- Keyboard: [GBoard](https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin)
-- Launcher: Stock (I find it good, no need to have extra launcher)
-- Browser: [Edge](https://play.google.com/store/apps/details?id=com.microsoft.emmx) (Personal)
-- Gallery: [Google Fotos](https://play.google.com/store/apps/details?id=com.google.android.apps.photos) (I use both stock and google fotos)
-- Music: [PowerAmp](https://play.google.com/store/apps/details?id=com.maxmpz.audioplayer) or [PowerAudio](https://play.google.com/store/apps/details?id=power.amp.musicplayer.pi.audioplayer)
-- Video: [MX Player](https://play.google.com/store/apps/details?id=com.mxtech.videoplayer.ad)
-- Messages: [Google Messages](https://play.google.com/store/apps/details?id=com.google.android.apps.messaging)
-- Phone: Stock dialer and contacts (Works fine and supports call recording out of the box!)
-- E-mail: [Outlook](https://play.google.com/store/apps/details?id=com.microsoft.office.outlook) or [Gmail](https://play.google.com/store/apps/details?id=com.google.android.gm)
+- **Keyboard:** [GBoard](https://play.google.com/store/apps/details?id=com.google.android.inputmethod.latin)
+- **Launcher:** Stock (I find it good, no need to have extra launcher)
+- **Browser:** [Edge](https://play.google.com/store/apps/details?id=com.microsoft.emmx) (Personal)
+- **Gallery:** [Google Fotos](https://play.google.com/store/apps/details?id=com.google.android.apps.photos) (I use both stock and google fotos)
+- **Music:** [PowerAmp](https://play.google.com/store/apps/details?id=com.maxmpz.audioplayer) or [PowerAudio](https://play.google.com/store/apps/details?id=power.amp.musicplayer.pi.audioplayer)
+- **Video:** [MX Player](https://play.google.com/store/apps/details?id=com.mxtech.videoplayer.ad)
+- **Messages:** [Google Messages](https://play.google.com/store/apps/details?id=com.google.android.apps.messaging)
+- **Phone:** Stock dialer and contacts (Works fine and supports call recording out of the box!)
+- **E-mail:** [Outlook](https://play.google.com/store/apps/details?id=com.microsoft.office.outlook) or [Gmail](https://play.google.com/store/apps/details?id=com.google.android.gm)
 
 ## My recommendation for must-have apps
 
