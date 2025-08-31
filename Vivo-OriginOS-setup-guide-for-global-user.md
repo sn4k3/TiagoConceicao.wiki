@@ -61,7 +61,7 @@
 9. You can do the same with system apps (Show system), search for "vivo" and "baidu" keywords and get rid of a few if able to uninstall, but don't worry much about this step and only do if you know what you are doing.
 10. At this point phone is clean from bloatware!
 11. Go to settings, explore each menu and entry, take your time to read each description and configure all options according your preference. It's important to go sequential and not jump, do this with spare time!
-12. Go to settings, search for: "Google", find the Basic google services and enable.
+12. Go to settings, search for: "Google", find the Basic google services and enable it.
 13. Go to V-Appstore, search for: "Google play" and install it.
 14. Configure your google account, check for updates and start to install your apps.
 
@@ -73,7 +73,7 @@
 - Launcher: Stock (I find it good, no need to have extra launcher)
 - Browser: [Edge](https://play.google.com/store/apps/details?id=com.microsoft.emmx) (Personal)
 - Gallery: [Google Fotos](https://play.google.com/store/apps/details?id=com.google.android.apps.photos) (I use both stock and google fotos)
-- Music: [PowerAudio](https://play.google.com/store/apps/details?id=power.amp.musicplayer.pi.audioplayer)
+- Music: [PowerAmp](https://play.google.com/store/apps/details?id=com.maxmpz.audioplayer) or [PowerAudio](https://play.google.com/store/apps/details?id=power.amp.musicplayer.pi.audioplayer)
 - Video: [MX Player](https://play.google.com/store/apps/details?id=com.mxtech.videoplayer.ad)
 - Messages: [Google Messages](https://play.google.com/store/apps/details?id=com.google.android.apps.messaging)
 - Phone: Stock dialer and contacts (Works fine and supports call recording out of the box!)
