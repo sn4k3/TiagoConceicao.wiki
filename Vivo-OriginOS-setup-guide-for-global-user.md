@@ -488,7 +488,7 @@ So, as long your device have that requirements it doesn't matter if your phone i
 
 Here a workaround:
 
-- Download [Poweramp Equalizer](https://play.google.com/store/apps/details?id=com.maxmpz.equalizer)
+- Install [Poweramp Equalizer](https://play.google.com/store/apps/details?id=com.maxmpz.equalizer) [Payed after 30 days]
 - Go app settings / information
   - Enable Autorun
   - Enable high battery usage in background
