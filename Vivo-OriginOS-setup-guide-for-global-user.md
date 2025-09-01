@@ -553,6 +553,8 @@ If you careful with your phone you can skip this, but we are never safe, for som
   - Create lens flare due light propagation and lack of coatings
   - Flash can introduce extra flare
 
+![RAWvsGlassCover](https://github.com/user-attachments/assets/2b1db70c-fb08-4633-b8d3-c0f7736bdd6c)
+
 Get both, try one and another and decide.
 Go with Metal first as it easier to remove and reapply.
 Then apply the Blueo glass if you dislike the metal ring
