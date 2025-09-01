@@ -26,6 +26,9 @@
 - Hold power button to trigger your AI
 - Double click power to trigger your wallet app
 - WearOS (Some users report that installing WearOS via vivo store works with Samsung watches)
+  - **Best alternatives:**
+  - Amazfit Watches, eg: Amazfit T-Rex 3 or superior
+  - Huawei Watches, eg: Huawei 5 GT Pro or superior
 - esim (Workaround) 🪛
   - While native eSim is not supported on OriginOS, you can buy an esim adaptor and use it like regular sim card
   - Search for: eSim adapter sim card
