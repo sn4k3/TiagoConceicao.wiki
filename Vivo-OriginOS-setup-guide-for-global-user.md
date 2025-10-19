@@ -387,6 +387,7 @@ If you sign in with a proper [vivo account](#vivo-account) you will have phone b
 To overcome the drawbacks or if you don't use a vivo account there's a solution, using a pen drive to backup your phone!  
 This is called the OTG backup and will give you more options and control over the backup and restore.  
 **This includes:**
+- Backup phone settings
 - Backup application data (You can select individual apps and whatever to backup its data or not)
 - Backup internal storage (I recommend pruning it first)
 
