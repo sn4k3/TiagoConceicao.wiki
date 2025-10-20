@@ -347,7 +347,7 @@ Note: By setting High usage doesn't mean app will run all the time, for example,
 - Don't go below 20%
 - Don't go above 90% for extended period of time
 - If you game for extended periods of time consider set 80% threshold, plug the phone, and activate bypass charging
-- Don't use vivo stock charger, it put 50W in normal mode (About 2C) and even worse if you use super-fast charge mode at 90W (About 3.5C). Batteries should be charged at 1C to 1.5C, 1C is about 30W (6A) and 1.5C is 45W (9A). Think like your battery is +/- 6000mAh and 1C=6A, if you attempt to charge at 2C=12A you are feeding the double of it rated capacity, it will take it and regulate down when reaching near end but fast charges with high current will degrade your battery overtime, also the charge does not last as long as a slow charge. This applies to all battery devices, no matter if is a tablet, phone, pc, or car! 
+- Don't use vivo stock charger, it put 50W in normal mode (About 2C) and even worse if you use super-fast charge mode at 90W (About 3.5C). Batteries should be charged at 1C to 1.5C, 1C is about 30W (6A) and 1.5C is 45W (9A). Think like your battery is +/- 6000mAh and 1C=6A, if you attempt to charge at 2C=12A you are feeding the double of it rated capacity, it will take it and regulate down when reaching near end but fast charges with high current will degrade your battery overtime and overheat which is one of the greatest enemies of the batteries, also the charge does not last as long as a slow charge. This applies to all battery devices, no matter if is a tablet, phone, pc, or car! 
   - **My recommendation:**
   - Use slow charge if not in hurry (5V @ 1A to 3A --> 15W) 
   - Use 9V @ 1.5A to 2A --> 18W
