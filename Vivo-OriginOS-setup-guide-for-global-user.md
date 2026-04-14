@@ -123,7 +123,13 @@
   - On URL input: https://github.com/jaredcat/WiFiList
   - Click Add
   - Install
-
+- [Orion Store](https://github.com/RookieEnough/Orion-Store) - Store with app and updates for MicroG and Morphe
+  - Requires Obtainium
+  - Open Obtainium
+  - Click "Add app"
+  - On URL input: https://github.com/RookieEnough/Orion-Store
+  - Click Add
+  - Install
 
 # Recommended settings 🛠️
 
