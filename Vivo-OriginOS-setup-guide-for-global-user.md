@@ -108,7 +108,6 @@
 
 - [Motion Camera Pro](https://play.google.com/store/apps/details?id=com.motioncam.pro) - If you want to unlock full RAW video capabilities and/or LOG with LUT, this unlock your camera to maximum potential but require post-process and lots of space. This also have some draw backs as it bypass all hardware "goodies". [Sample vlog](https://www.youtube.com/watch?v=pZVnaPboTIQ).
 - [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm) - Automate and schedule actions and workflows on your device.
-- [Poweramp Equalizer](https://play.google.com/store/apps/details?id=com.maxmpz.equalizer) - Equalize speaker for better sound.
 
 ## Outside Google-play
 
@@ -499,6 +498,10 @@ So, as long your device have that requirements it doesn't matter if your phone i
 
 Here a workaround:
 
+### Old method before Origin update that brings in system equalizer:
+
+Please don't use this method as it require extra app, use new method instead!
+
 - Install [Poweramp Equalizer](https://play.google.com/store/apps/details?id=com.maxmpz.equalizer) [Payed after 30 days]
 - Go app settings / information
   - Enable Autorun
@@ -518,6 +521,16 @@ Here a workaround:
 In the end it should look like this:
 
 ![Screenshot_20250831_053952](https://github.com/user-attachments/assets/4dffa912-9c82-49f5-94a4-9bd57f43ccd0)
+
+### New method with system equalizer:
+
+- Go to settings
+- Sounds and vibration
+- Sound effects and quality
+- Equalizer
+  - Select "Powerful lows" or "e-sports Audio"
+  - Alternative: Do your custom setting
+- Enjoy better sound
 
 
 ## Where can I ask or suggest things about this guide ❔
